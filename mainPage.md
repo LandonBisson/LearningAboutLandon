@@ -4,6 +4,7 @@
 * Year at UCSD: 1st 👶
 * Warren College 🧸
 * Dungeon Master
+  
 <button id="d20-btn" onclick="rollD20()" style="padding: 8px 16px; font-size: 16px; cursor: pointer;">
   🎲 (Click here! Roll d20)
 </button>
@@ -12,11 +13,13 @@
 ## Next One Shot:
 [The Stygian Gambit - Keys from the Golden Vault - 5etools](https://5e.tools/adventure.html#kftgv,2)
 
+<script>
 function rollD20() {
-    const roll = Math.floor(Math.random() * 20) + 1;
-    const output = document.getElementById('d20-result');
-    output.textContent = roll === 20 ? '20 (Crit Happens!)' : roll === 1 ? '1 (One-derful!)' : roll;
-  }
+  const roll = Math.floor(Math.random() * 20) + 1;
+  const output = document.getElementById('d20-result');
+  output.textContent = roll === 20 ? '20 (Crit Happens!)' : roll === 1 ? '1 (One-derful!)' : roll;
+}
+</script>
 
 ## Favorites
 Favorite UCSD class: WCWP 10A w/ the GOAT Jeffery Gagnon
