@@ -1,0 +1,7 @@
+title: Learning About Landon
+description: Get to know some of Landons Intrests
+theme: minima
+
+# Adds mainPage.md to the top navigation menu
+header_pages:
+  - mainPage.md
