@@ -3,7 +3,17 @@
 # Learn About Landon Bissom 
 * Year at UCSD: 1st 👶
 * Warren College 🧸
-* Dungeon Master 🎲
+* Dungeon Master
+<button id="d20-btn" onclick="rollD20()" style="padding: 8px 16px; font-size: 16px; cursor: pointer;">
+  🎲 (Click here! Roll d20)
+</button>
+<span id="d20-result" style="margin-left: 12px; font-weight: bold; font-size: 18px;"></span>
+
+function rollD20() {
+    const roll = Math.floor(Math.random() * 20) + 1;
+    const output = document.getElementById('d20-result');
+    output.textContent = roll === 20 ? '20 (Crit Happens!)' : roll === 1 ? '1 (One-derful!)' : roll;
+  }
 
 ## Favorites
 Favorite UCSD class: WCWP 10A w/ the GOAT Jeffery Gagnon
@@ -16,3 +26,5 @@ Favorite foods at/ around UCSD:
 1. Pines: Loco Moco Kalua Pork Breakfast Plate 
 1. Rooftop: Pulled Pork Plate w/ Fries and Mac & Cheese
 1. 64 Triton Grill: Texas BBQ Burger w/ Curly Fries
+
+![A Barbecue burger in a red tray with curly fries.](./64-triton-grill-burger)
