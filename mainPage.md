@@ -1,11 +1,12 @@
-This is where you learn about Landon!
 
-# Landon Bissom 
-* Team: Labs!
-* Year at UCSD: 1st
+
+# Learn About Landon Bissom 
+* Year at UCSD: 1st 👶
+* Warren College 🧸
+* Dungeon Master 🎲
 
 ## Favorites
-Favorite UCSD class: WCWP 10A
+Favorite UCSD class: WCWP 10A w/ the GOAT Jeffery Gagnon
 
 Favorite food: *Fettuccine Alfredo*  
 Favorite drink: **Apple cider**  
