@@ -9,6 +9,9 @@
 </button>
 <span id="d20-result" style="margin-left: 12px; font-weight: bold; font-size: 18px;"></span>
 
+## Next One Shot:
+[The Stygian Gambit - Keys from the Golden Vault - 5etools](https://5e.tools/adventure.html#kftgv,2)
+
 function rollD20() {
     const roll = Math.floor(Math.random() * 20) + 1;
     const output = document.getElementById('d20-result');
@@ -27,4 +30,4 @@ Favorite foods at/ around UCSD:
 1. Rooftop: Pulled Pork Plate w/ Fries and Mac & Cheese
 1. 64 Triton Grill: Texas BBQ Burger w/ Curly Fries
 
-![A Barbecue burger in a red tray with curly fries.](./64-triton-grill-burger)
+![A Barbecue burger in a red tray with curly fries.](./C310C674-C6BE-4AC7-A4CD-6840B414F003_1_105_c.png)
